@@ -63,12 +63,7 @@ A robust, feature-rich Chess game built with **Java** and **Swing**. This applic
 
 ## 📸 Screenshots
 
-*(Add screenshots of your Classic, Modern, and Dark themes here)*
+![Classic Theme](ClassicTheme.png)
+![Modern Theme](ModernTheme.png)
+![Starting Interface](StartingUI.png)
 
-## 🤝 Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-## 📜 License
-
-This project is open-source and available under the [MIT License](LICENSE).
